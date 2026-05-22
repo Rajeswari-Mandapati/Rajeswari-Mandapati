@@ -1,16 +1,22 @@
-## Hi there 👋
+## Hi, I'm Rajeswari Mandapati👋  
+Frontend Developer • HTML • CSS • JavaScript • Responsive Web Design
 
-<!--
-**Rajeswari-Mandapati/Rajeswari-Mandapati** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔭 Current project: Personal Portfolio Website & Resume Website
 
-Here are some ideas to get you started:
+🌱 Learning: Advanced JavaScript, Responsive Design, Modern UI Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎨 Interested in creating clean and user-friendly web interfaces
+
+🌐 LinkedIn: https://www.linkedin.com/in/rajeswari-mandapati-b9966540a?utm_source=share_via&utm_content=profile&utm_medium=member_android
+
+• 📫 rajeswarimandapati12@gmail.com
+
+
+
+# Tech
+HTML, CSS, JavaScript, Responsive Web Design, VS Code, GitHub
+
+# Projects (Pinned Below)
+1. Portfolio Website – Personal portfolio with responsive design
+2. Resume Website – Professional resume using HTML & CSS
+3. Landing Page Design – Modern responsive webpage UI
